@@ -380,11 +380,12 @@ My goal is not only to write code, but to understand the **business process behi
 
 ---
 
-# 📊 GitHub
+# 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mlellah&show_icons=true&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mlellah&layout=compact&hide_border=true" height="180"/>
+</p>
 
 ---
 
@@ -405,3 +406,4 @@ I'm open to discussing:
 ---
 
 ⭐ If you find my projects useful, feel free to explore my repositories and connect with me.
+
