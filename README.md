@@ -378,16 +378,6 @@ Business Requirements
 
 My goal is not only to write code, but to understand the **business process behind the requirement** and implement a reliable, maintainable and scalable ERP solution.
 
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mlellah&show_icons=true&hide_border=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mlellah&layout=compact&hide_border=true" height="180"/>
-</p>
-
----
 
 # 📫 Let's Connect
 
